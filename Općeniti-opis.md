@@ -5,8 +5,8 @@ Sustav služi praćenju studenata tijekom semestra kako bi omogućio obradu poda
 ## Funkcionalni zahtjevi
 | Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet | Izvor
 | --- | --- | --- | --- | --- | --- |
-| FZ-1 | Mogućnost registracije i prijave | Svaki profesor bi trebao biti registriran na sustav preko svojeg korisničkog računa. Prijavu bi trebao moći izvršiti kada je račun uspješno registriran. | Pokušaj prijave kada račun nije registriran. | 1 | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
-| FZ-2 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-1 | Mogućnost registracije i prijave | Svaki profesor bi trebao registrirati svoj račun kod sistem administratora. Prijavu bi trebao moći izvršiti kada je račun uspješno registriran. | Pokušaj prijave kada račun nije registriran. | 1 | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-2 | Mogućnost unosa, obrade te prikaza elemenata praćenja | Nositelj kolegija bi trebao moći unijeti elemente praćenja na temlju kojih će se kasnije vršiti evaluacija studenata. Također, omogućeno mu je da te elemente mijenja u dogovorenom vremenskom periodu. (elementi praćenja ne mogu se mijenjati tijekom semestra) | Softver se ponaša u skladu s unešenim elementima praćenja. | 1 | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
 | FZ-3 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
 | FZ-4 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
 | FZ-5 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
