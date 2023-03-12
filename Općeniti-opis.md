@@ -5,5 +5,13 @@ Sustav služi praćenju studenata tijekom semestra kako bi omogućio obradu poda
 ## Funkcionalni zahtjevi
 | Identifikator | Zahtjev | Obrazloženje | Način provjere | Prioritet | Izvor
 | --- | --- | --- | --- | --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged | 
+| FZ-1 | Mogućnost registracije i prijave | Svaki profesor bi trebao biti registriran na sustav preko svojeg korisničkog računa. Prijavu bi trebao moći izvršiti kada je račun uspješno registriran. | Pokušaj prijave kada račun nije registriran. | 1 | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-2 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-3 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-4 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-5 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-6 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-7 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-8 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-9 |  |  |  |  | Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju - Programsko inženjerstvo |
+| FZ-2 |  |  |  |  |  |
